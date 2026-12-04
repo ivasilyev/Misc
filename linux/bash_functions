@@ -83,8 +83,9 @@ function get_external_ip {
 
 function short_rsync {
     rsync \
+        --acls \
         --archive \
-        --ignore-existing \
+        --hard-links \
         --perms \
         --progress \
         --stats \

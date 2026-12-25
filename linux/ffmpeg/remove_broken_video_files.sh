@@ -33,10 +33,10 @@ check_video() {
     )"
 
     if [ -n "$err" ]
-        then
+    then
         banner "Delete broken file: '${file}' based on the output: '${err}'"
-        # rm -fv -- "${file}"
-        else
+        rm -fv -- "${file}"
+    else
         echo "Skip good file: '${file}'"
     fi
 }

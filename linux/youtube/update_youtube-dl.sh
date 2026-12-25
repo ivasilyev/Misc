@@ -48,4 +48,6 @@ get_file "$(get_github_dl_links "oven-sh" "bun" | grep 'bun-linux-x64-baseline-p
 unzip -o "/tmp/bun.zip" -d /tmp
 mv -v "/tmp/bun-linux-x64-baseline-profile/"* ./bin/
 
+chmod +x ./bin/
+
 echo Done
